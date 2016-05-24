@@ -19,4 +19,4 @@ BYOPuppet is a project that aims to
 
 ### Contributing
 
-If you want to add file modifications, assembly documentation, etc., you need to request access at the **Contributor ** level. An Admin will grant you permission as soon as they are able. If you join as an **Observer/User** , you won't get to see the defects, it'll just add BYOPuppet to your Dashboard.
+If you want to add file modifications, assembly documentation, etc., you need to request access at the **Contributor** level. An Admin will grant you permission as soon as they are able. If you join as an **Observer/User** , you won't get to see the defects, it'll just add BYOPuppet to your Dashboard.
