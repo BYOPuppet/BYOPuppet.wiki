@@ -1,4 +1,4 @@
 [Introduction](Introduction) 
 
-**[Projects]** (Projects)
+[Projects] (Projects)
 Free Standing Table-Top Puppet
