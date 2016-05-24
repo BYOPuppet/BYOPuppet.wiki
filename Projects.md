@@ -3,6 +3,6 @@ For easy reference, **ALL** tutorials for puppet construction, tips, and referen
 Projects may reference files (ex. balljoint_1half_PVCfit.stl ), however downloadable files will remain in their respective folder.
 
 
-**Tutorial Formatting**
+### Tutorial Formatting
 
 Please include all _materials_, _tools_, and possible _files_ used to create the project you are sharing. 
