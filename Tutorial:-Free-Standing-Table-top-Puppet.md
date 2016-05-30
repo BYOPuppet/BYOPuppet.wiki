@@ -1,3 +1,5 @@
+![](http://static1.squarespace.com/static/53ff8881e4b04e39d68dcf60/t/540e8066e4b0a9043e9e4b67/1410236535749/?format=1000w)
+<br>
 # 3D Models for BYOPuppet!
 
 This is a repository of files dedicated towards 3D printing puppet and automaton parts. Models are stored in real world (1x) scale. STL units are millimeters.
