@@ -2,7 +2,13 @@
 
 This is a repository of files dedicated towards 3D printing puppet and automaton parts. Models are stored in real world (1x) scale. STL units are millimeters.
 
+Directory Structure
+
+Each 3D models was originally designed with specific additive manufacturing technology in mind. For example, 
+
 ## 3D Printing 
+
+
 
 ### FDM (Fused Deposition Modeling, also known as FFF or Fused Filament Fabrication)
 ![](http://images.gizmag.com/inline/3d-printer-comparison-11.jpg)
