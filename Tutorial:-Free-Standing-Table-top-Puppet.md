@@ -6,7 +6,7 @@
 * Each 3D models was originally designed to meet the production process of a given 3D printing technology. 
 * 3D models are organized in folders according to their recommended printing method.
 
--*FDM (Fused Deposition Modeling, also known as FFF or Fused Filament Fabrication)**
+*FDM (Fused Deposition Modeling, also known as FFF or Fused Filament Fabrication)**
 ![](http://images.gizmag.com/inline/3d-printer-comparison-11.jpg)
 _image source Gizmag_
 The most common 3D printing technology of desktop printers. Plastic filament is extruded through a heated nozzle that then deposits material
