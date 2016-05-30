@@ -7,4 +7,5 @@ Projects may reference files (ex. balljoint_1half_PVCfit.stl ), however download
 
 Please include all _materials_, _tools_, and reference any possible _files_ used to create the project you are sharing. 
 
-**Happy Making!**
+
+Thank you and happy making!
