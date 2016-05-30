@@ -4,7 +4,7 @@ This is a repository of files dedicated towards 3D printing puppet and automaton
 
 ### 3D Printing 
 
-## FDM (Fused Deposition Modeling, also known as FFF or Fused Filament Fabrication)
+# FDM (Fused Deposition Modeling, also known as FFF or Fused Filament Fabrication)
 The most common 3D printing technology of desktop printers. Uses 
 
-## SLS (Selective Laser Sintering)
+# SLS (Selective Laser Sintering)
