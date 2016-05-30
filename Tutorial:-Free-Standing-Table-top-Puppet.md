@@ -2,7 +2,7 @@
 
 This is a repository of files dedicated towards 3D printing puppet and automaton parts. Models are stored in real world (1x) scale. STL units are millimeters.
 
-Directory Structure
+## Directory Structure
 
 Each 3D models was originally designed to meet the production process of a given 3D printing technology. 
 3D models are organized in folders according to their recommended printing method.
