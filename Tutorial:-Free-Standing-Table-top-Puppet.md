@@ -4,11 +4,12 @@ This is a repository of files dedicated towards 3D printing puppet and automaton
 
 Directory Structure
 
-Each 3D models was originally designed with specific additive manufacturing technology in mind. For example, 
+Each 3D models was originally designed to meet the production process of a given 3D printing technology. 
+3D models are organized in folders according to their recommended printing method.
+
+
 
 ## 3D Printing 
-
-
 
 ### FDM (Fused Deposition Modeling, also known as FFF or Fused Filament Fabrication)
 ![](http://images.gizmag.com/inline/3d-printer-comparison-11.jpg)
@@ -20,3 +21,5 @@ Common examples include Makerbot, Ultimkaer, and RepRap
 ![](http://images.shapeways.com/picture/image//udesign/tutorials/designing_mechanical_parts_for_3d_printing/06.png)
 _image source Shapeways_
 Select Laser Sintering uses a laser to fuse powdered material to create a solid object.  Unlike other additive manufacturing such as FDM and SLA (stereolithography), SLS does not require special support structures to fabricate overhanging designs.  
+
+Note: To help BYOPuppet grow as a resource, all are invited to download a 3d file, modify it to meet the needs of your preferred printing method, and upload the new version to be shared with the community. 
